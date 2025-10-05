@@ -1,0 +1,77 @@
+.hero {
+  position: relative;
+  width: 100%;
+  
+
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+
+ 
+  background-image: url('https://ddi-dev.com/uploads/web-team.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+
+
+  &__overlay {
+    background-color: rgba(0, 0, 0, 0.29);
+    width: 100%;
+    height: 100vh;
+
+    display: flex;            
+    flex-direction: column;
+    // justify-content: center;
+  }
+
+  &__content {
+    text-align: left;
+    max-width: 600px;
+    margin-bottom: 60px;
+     padding: 80px 10%;
+     margin-top: 50px;
+
+    h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+  }
+
+  &__buttons {
+    margin-top: 30px;
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin-right: 15px;
+      border-radius: 30px;
+      background: transparent;
+      color: white;
+      border: 2px solid $blue;
+      font-weight: bold;
+      transition: all 0.3s ease;
+
+      &:hover {
+         background: linear-gradient(90deg, $blue, $red);
+        color: #003f5c;
+      }
+
+      &--outline {
+        background: none;
+        color: white;
+        border: 2px solid $blue;
+
+        &:hover {
+          background: linear-gradient(90deg, $blue, $red);
+          color: #003f5c;
+        }
+      }
+    }
+  }
+}

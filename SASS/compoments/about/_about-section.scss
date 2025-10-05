@@ -1,0 +1,61 @@
+ .about-section {
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .about-image {
+      flex: 0 0 45%;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .about-content {
+      flex: 1;
+    }
+
+    .about-label {
+      color:rgb(0, 183, 255);
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .about-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+      color:rgb(5, 179, 248);
+    }
+
+    .about-description {
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+    .read-more-btn {
+      display: inline-block;
+       background: linear-gradient(90deg, $blue, $red);
+      color:white;
+      padding: 0.875rem 2rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 1.5rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .read-more-btn:hover {
+      background-color:$blue;
+    }

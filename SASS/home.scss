@@ -1,0 +1,20 @@
+
+@import "./compoments/mixins";
+@import "./compoments/variable";
+@import "./compoments/home/footer";
+@import "./compoments/home/navbar";
+@import "./compoments/home/it-careers-section";
+@import "./compoments/home/hero";
+@import "./compoments/home/support";
+@import "./compoments/home/digital-education-program";
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}

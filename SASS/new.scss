@@ -1,0 +1,19 @@
+@import "./compoments/mixins";
+@import "./compoments/variable";
+@import "./compoments/new/hero";
+@import "./compoments/new/navbar";
+@import "./compoments/new/card";
+@import "./compoments/new/footer";
+*{
+
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}

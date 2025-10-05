@@ -1,0 +1,448 @@
+.footer {
+  background-color: black;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+.footer__top .footer__column {
+  flex: 1 1 180px;
+}
+.footer__top .footer__column h4 {
+  font-size: 16px;
+  color: red;
+  margin-bottom: 12px;
+}
+.footer__top .footer__column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer__top .footer__column ul li {
+  margin-bottom: 8px;
+  color: white;
+  font-size: 14px;
+}
+.footer__top .footer__column ul li strong {
+  color: skyblue;
+}
+.footer__divider {
+  margin: 40px 0 20px;
+  border: none;
+  border-top: 1px solid #e1e1e1;
+}
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.footer__bottom .footer__apps img {
+  height: 40px;
+  margin-right: 10px;
+  cursor: pointer;
+  background-color: white;
+}
+.footer__bottom .footer__socials img {
+  height: 32px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.footer__bottom .footer__back-to-top {
+  background: linear-gradient(160deg, #1a0033, #3e1c60, #2d0c46);
+  border: none;
+  font-size: 18px;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.footer__bottom .footer__back-to-top:hover {
+  background-color: #999;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.367);
+  font-family: Arial, Helvetica, sans-serif;
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+}
+.navbar__logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 90px;
+  height: 100px;
+}
+.navbar__logo img {
+  height: 80px;
+  width: 90px;
+  padding: 10px 40px;
+}
+.navbar__logo .navbar__tagline {
+  font-size: 14px;
+  color: #16738e;
+  margin-top: 4px;
+}
+.navbar__menu {
+  display: flex;
+  gap: 24px;
+}
+.navbar__menu a {
+  list-style: none;
+  text-decoration: none;
+  margin-right: 20px;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.navbar__menu a:hover {
+  color: skyblue;
+}
+.navbar__menu a.active {
+  color: red;
+  font-weight: 600;
+}
+.navbar__quote a {
+  display: inline-block;
+  padding: 10px 22px;
+  background: linear-gradient(to right, #b90059, #efd6d2);
+  border-radius: 50px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+.navbar__quote a:hover {
+  opacity: 0.9;
+}
+
+.it-careers-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.image-column {
+  flex: 1;
+  min-width: 0;
+}
+.image-column img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.text-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.text-column p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #333333;
+  text-align: justify;
+}
+
+@media (max-width: 968px) {
+  .content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .image-column,
+  .text-column {
+    flex: 1 1 100%;
+  }
+  .text-column p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+@media (max-width: 768px) {
+  .it-careers-section {
+    padding: 2rem 1rem;
+  }
+  .content-wrapper {
+    gap: 1.5rem;
+  }
+}
+.hero {
+  position: relative;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  background-image: url("https://ddi-dev.com/uploads/web-team.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+.hero__overlay {
+  background-color: rgba(0, 0, 0, 0.29);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.hero__content {
+  text-align: left;
+  max-width: 600px;
+  margin-bottom: 60px;
+  padding: 80px 10%;
+  margin-top: 50px;
+}
+.hero__content h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.hero__content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.hero__buttons {
+  margin-top: 30px;
+}
+.hero__buttons .btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-right: 15px;
+  border-radius: 30px;
+  background: transparent;
+  color: white;
+  border: 2px solid rgb(2, 183, 255);
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.hero__buttons .btn:hover {
+  background: linear-gradient(90deg, rgb(2, 183, 255), red);
+  color: #003f5c;
+}
+.hero__buttons .btn--outline {
+  background: none;
+  color: white;
+  border: 2px solid rgb(2, 183, 255);
+}
+.hero__buttons .btn--outline:hover {
+  background: linear-gradient(90deg, rgb(2, 183, 255), red);
+  color: #003f5c;
+}
+
+.donation-section {
+  padding: 4rem 2rem;
+  background-color: white;
+}
+.donation-section h1 {
+  font-size: 50px;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.text-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.content-wrapper h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(2, 183, 255);
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.text-column h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(2, 183, 255);
+  margin-bottom: 1.5rem;
+}
+
+.text-column p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #6b7280;
+  text-align: justify;
+}
+
+.image-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.image-column img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  display: block;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 968px) {
+  .content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .text-column h2 {
+    font-size: 1.5rem;
+  }
+  .text-column p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+@media (max-width: 768px) {
+  .donation-section {
+    padding: 2rem 1rem;
+  }
+  .content-wrapper {
+    gap: 1.5rem;
+  }
+}
+.digital-education-program {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  margin: 0 auto;
+  margin-bottom: 90px;
+}
+.digital-education-program .header {
+  text-align: center;
+}
+.digital-education-program .header h2 {
+  font-weight: 600;
+  margin-bottom: 3px;
+  color: rgb(2, 183, 255);
+  font-size: 40px;
+}
+.digital-education-program .header p {
+  color: #555;
+  text-align: center;
+  padding: 40px;
+  font-size: 15px;
+}
+.digital-education-program .header p .highlight {
+  color: red;
+  font-weight: bold;
+}
+.digital-education-program .content {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.digital-education-program .content .text-block {
+  flex: 1 1 60%;
+  font-size: 14px;
+  margin-left: 50px;
+}
+.digital-education-program .content .text-block .main-image {
+  width: 80%;
+  margin-left: 8px;
+  height: 50vh;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.digital-education-program .content .text-block h3 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: rgb(2, 183, 255);
+}
+.digital-education-program .content .text-block p {
+  line-height: 1.6;
+}
+.digital-education-program .content .text-block p a {
+  color: #555;
+  text-decoration: underline;
+}
+.digital-education-program .content .text-block p a:hover {
+  color: red;
+}
+.digital-education-program .content .cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  height: 90vh;
+}
+.digital-education-program .content .cards .card {
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.digital-education-program .content .cards .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.digital-education-program .content .cards .professional-skills {
+  background-color: white;
+  width: 70%;
+  height: 30vh;
+}
+.digital-education-program .content .cards .professional-skills p {
+  color: red;
+}
+.digital-education-program .content .cards .personal-development {
+  background-color: white;
+  width: 70%;
+  margin-bottom: 500px;
+  color: red;
+}
+.digital-education-program .content .cards .integration-support {
+  background-color: rgb(0, 147.3754940711, 206);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  font-family: "Times New Roman", Times, serif;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+}/*# sourceMappingURL=home.css.map */

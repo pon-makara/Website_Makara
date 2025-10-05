@@ -1,0 +1,24 @@
+
+@import "./compoments/mixins";
+@import "./compoments/variable";
+@import "./compoments/about/navbar";
+@import "./compoments/about/about-section";
+@import "./compoments/about/footer";
+@import "./compoments/about/hero";
+@import "./compoments/about/nomadlab-section";
+@import "./compoments/about/selection-process";
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
